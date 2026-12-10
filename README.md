@@ -46,8 +46,8 @@ See [PRIVACY.md](PRIVACY.md).
 
 Versions up to 0.16 were signed with a key that is no longer available, so Android refuses to install 0.17 over them ("App not installed"). To keep your saves, open the old Trove and export a backup file (main screen, the down-arrow button, "Save a backup file"), uninstall the old app, install the new APK, then restore from that file. Photos and videos are not in the backup, so save anything you want to keep first.
 
-Version 0.17 and later are signed with the same key, so future updates install over each other.
+Version 0.17 and later are signed with the same key. 0.18 also moves to a new app id, `com.yadavnitesh.trove`, so it installs as a separate app instead of updating 0.17: export a backup from 0.17 first, then uninstall it. Releases after 0.18 keep that app id, so they update each other.
 
 ## Version
 
-Latest release: 0.17 (package `com.trove.app`).
+Latest release: 0.18 (package `com.yadavnitesh.trove`).
